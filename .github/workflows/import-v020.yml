@@ -21,6 +21,7 @@ jobs:
           gh api repos/EbrahimAgaber/ProcSense/releases/tags/v0.2.0 --jq '.body' > notes.md
           TITLE=$(gh api repos/EbrahimAgaber/ProcSense/releases/tags/v0.2.0 --jq '.name')
           gh release create v0.2.0 \
+            -R EbrahimAgaber/ProcSense-Releases \
             --title "$TITLE" \
             --notes-file notes.md \
             "assets/ProcSense-Setup-0.2.0-x64.exe" \
